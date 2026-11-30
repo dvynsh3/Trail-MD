@@ -8,9 +8,11 @@
 
 ## What it does
 - **Write:** headings, bold, italic, strike, quotes, lists and tasks show as formatted text; the line with your cursor shows the raw markdown.
+- **Search:** Ctrl+F finds in the open note with every match highlighted; Enter and Shift+Enter move between matches.
+- **Fold and outline:** fold any heading, fold all from the right-click menu, and jump around from the Outline panel in the sidebar.
 - **Two windows:** open a second note next to the first; new files open in the window you last clicked.
 - **Keep your notes:** notes are saved in your browser as you type, and listed under Recent.
-- **Backups:** a copy is taken every 4 minutes if something changed (up to 15, covering the last hour).
+- **Backups:** a copy is taken every 4 minutes if something changed (up to 15, covering the last hour), then one per day for 20 days. Exporting with backups puts them under a `# Backup` heading at the bottom; importing that file restores them.
 - **Templates:** meeting notes, to-do and roadmap.
 - **Move out:** export as .md (Ctrl+E) or to PDF through the print dialog; import by browsing, pasting or dropping a file anywhere.
 - **Look:** light and dark, with the logo switching to match.
@@ -24,7 +26,7 @@
 - Notes live in this browser only. Cloud sign-in (Google Drive, OneDrive, Mega) is under development.
 - Tables are edited as markdown text for now.
 - Mermaid diagrams and maths load from a CDN, so they need an internet connection. Everything else works offline.
-- Editing table cells directly and cloud sign-in are not built yet.
+- Editing table cells directly, foldable callouts, inline maths and cloud sign-in are not built yet.
 
 ## Privacy and data
 Everything stays in your browser (`localStorage`). No analytics, and nothing is sent to the author.
