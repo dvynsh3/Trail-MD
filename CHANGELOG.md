@@ -2,6 +2,9 @@
 ## v0.1.0 (2026-11-29)
 First version: live-preview markdown editor, one or two windows, recent files, toolbar, templates, in-browser backups, export to .md and PDF.
 
+## v0.4.1 (2026-11-30)
+Cursor visible inside tables, clicking between cells keeps focus, arrow keys enter and leave tables, tables centred, default table has Column1-3, line numbers stay aligned around tables, list type change handles nesting and numbering, search count inside the box, banner buttons centred, Backups submenu in the right-click menu, PDF with real page margins matching the preview.
+
 ## v0.4.0 (2026-11-29)
 Editable tables in preview, callout button and type menu, Word-style fold arrows, consistent icons, right-aligned dropdown cards with labels, formatted PDF export, .docx export, tabs insert real tabs (4 wide), dropped files no longer paste into the note, outline follows the focused window, translucent cursor line so selections show, seeded sample notes.
 
