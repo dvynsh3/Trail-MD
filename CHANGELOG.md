@@ -2,6 +2,9 @@
 ## v0.1.0 (2026-11-29)
 First version: live-preview markdown editor, one or two windows, recent files, toolbar, templates, in-browser backups, export to .md and PDF.
 
+## v0.4.0 (2026-11-29)
+Editable tables in preview, callout button and type menu, Word-style fold arrows, consistent icons, right-aligned dropdown cards with labels, formatted PDF export, .docx export, tabs insert real tabs (4 wide), dropped files no longer paste into the note, outline follows the focused window, translucent cursor line so selections show, seeded sample notes.
+
 ## v0.3.1 (2026-11-29)
 Works when opened straight from a folder in Firefox (cm.js is now a plain script). Below 900px wide the file sidebar becomes a menu button and only the active window shows.
 

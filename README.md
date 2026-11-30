@@ -14,7 +14,10 @@
 - **Keep your notes:** notes are saved in your browser as you type, and listed under Recent.
 - **Backups:** a copy is taken every 4 minutes if something changed (up to 15, covering the last hour), then one per day for 20 days. Exporting with backups puts them under a `# Backup` heading at the bottom; importing that file restores them.
 - **Templates:** meeting notes, to-do and roadmap.
-- **Move out:** export as .md (Ctrl+E) or to PDF through the print dialog; import by browsing, pasting or dropping a file anywhere.
+- **Tables:** click a cell and type; Tab moves between cells and adds rows, right-click for row and column options.
+- **Callouts and more:** all 13 Obsidian callout types, footnotes, tags, wiki links, highlights, Mermaid diagrams and maths.
+- **Move out:** export as .md (Ctrl+E), PDF (formatted page with margins, through the print dialog) or Word (.docx); import by browsing, pasting or dropping a file anywhere.
+- **Small screens:** below 900px the file list becomes a menu and only the active window shows.
 - **Look:** light and dark, with the logo switching to match.
 
 ## Quick start
@@ -24,9 +27,8 @@
 
 ## Known limits
 - Notes live in this browser only. Cloud sign-in (Google Drive, OneDrive, Mega) is under development.
-- Tables are edited as markdown text for now.
 - Mermaid diagrams and maths load from a CDN, so they need an internet connection. Everything else works offline.
-- Editing table cells directly, foldable callouts, inline maths and cloud sign-in are not built yet.
+- Foldable callouts, inline maths and cloud sign-in are not built yet.
 
 ## Privacy and data
 Everything stays in your browser (`localStorage`). No analytics, and nothing is sent to the author.
@@ -36,3 +38,7 @@ Everything stays in your browser (`localStorage`). No analytics, and nothing is 
 
 ## Developing
 `cm.js` is the CodeMirror 6 bundle (state, view, commands), built with esbuild and wrapped as a plain script that sets `window.CM` so the app also works from a local folder. Build: `npm i @codemirror/state@6.4.1 @codemirror/view@6.26.3 @codemirror/commands@6.5.0 esbuild`, then `npx esbuild entry.js --bundle --format=esm --minify --outfile=cm.js`.
+
+## Sample notes
+`samples/` holds the notes that ship with the app (Welcome, an Obsidian syntax test and a feature tour). They are also built into `index.html` and will be removed in the first major version.
+`docx.js` is the offline build of the docx library used for Word export.
