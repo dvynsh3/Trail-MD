@@ -23,10 +23,14 @@
 ## Known limits
 - Notes live in this browser only. Cloud sign-in (Google Drive, OneDrive, Mega) is under development.
 - Tables are edited as markdown text for now.
-- The editor loads from a CDN, so the app needs an internet connection.
+- Mermaid diagrams and maths load from a CDN, so they need an internet connection. Everything else works offline.
+- Editing table cells directly and cloud sign-in are not built yet.
 
 ## Privacy and data
 Everything stays in your browser (`localStorage`). No analytics, and nothing is sent to the author.
 
 ## Licence
 [GNU GPL v3.0 or later](LICENSE). Copyright (C) 2026 dvynsh3.
+
+## Developing
+`cm.js` is the CodeMirror 6 bundle (state, view, commands) built with esbuild: `npm i @codemirror/state@6.4.1 @codemirror/view@6.26.3 @codemirror/commands@6.5.0 esbuild`, then `npx esbuild entry.js --bundle --format=esm --minify --outfile=cm.js`.
