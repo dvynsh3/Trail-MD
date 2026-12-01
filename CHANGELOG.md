@@ -2,6 +2,9 @@
 ## v0.1.0 (2026-11-29)
 First version: live-preview markdown editor, one or two windows, recent files, toolbar, templates, in-browser backups, export to .md and PDF.
 
+## v0.4.3 (2026-11-30)
+Arrow keys into a table from its left and right edges, scroll and cursor kept when toggling line numbers or view, Tab and Shift+Tab renumber list items, list type changes apply to one nesting level, search X sits where the search icon was, PDF with 25.4mm margins printed from a hidden frame so the page behind the print dialog is untouched.
+
 ## v0.4.2 (2026-11-30)
 The editor library is now inside index.html, so a missing cm.js can no longer leave a blank page.
 
