@@ -2,6 +2,9 @@
 ## v0.1.0 (2026-11-29)
 First version: live-preview markdown editor, one or two windows, recent files, toolbar, templates, in-browser backups, export to .md and PDF.
 
+## v0.4.5 (2026-12-01)
+Backups open beside the note inside the same window when only one window is open, backup cards render as a scaled-down live preview, Edit makes a card editable like the main editor and clicking outside ends editing, Enter in the file name moves to the top of the note, line numbers re-measure after layout changes, smaller callout toolbar icon.
+
 ## v0.4.4 (2026-12-01)
 Fixed the blank bar at the bottom of the page (Mermaid rendered its working area inside the page, now offscreen and cached), Ctrl+P exports PDF, Ctrl+Enter adds a table column, shortcuts popup (status bar link or Ctrl+/), undo and redo buttons disable when there is nothing to undo or redo.
 
