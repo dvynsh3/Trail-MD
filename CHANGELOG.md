@@ -2,6 +2,9 @@
 ## v0.1.0 (2026-11-29)
 First version: live-preview markdown editor, one or two windows, recent files, toolbar, templates, in-browser backups, export to .md and PDF.
 
+## v0.4.4 (2026-12-01)
+Fixed the blank bar at the bottom of the page (Mermaid rendered its working area inside the page, now offscreen and cached), Ctrl+P exports PDF, Ctrl+Enter adds a table column, shortcuts popup (status bar link or Ctrl+/), undo and redo buttons disable when there is nothing to undo or redo.
+
 ## v0.4.3 (2026-11-30)
 Arrow keys into a table from its left and right edges, scroll and cursor kept when toggling line numbers or view, Tab and Shift+Tab renumber list items, list type changes apply to one nesting level, search X sits where the search icon was, PDF with 25.4mm margins printed from a hidden frame so the page behind the print dialog is untouched.
 
