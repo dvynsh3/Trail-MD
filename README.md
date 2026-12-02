@@ -10,6 +10,8 @@
 - **Write:** headings, bold, italic, strike, quotes, lists and tasks show as formatted text; the line with your cursor shows the raw markdown.
 - **Search:** Ctrl+F finds in the open note with every match highlighted; Enter and Shift+Enter move between matches.
 - **Fold and outline:** fold any heading, fold all from the right-click menu, and jump around from the Outline panel in the sidebar.
+- **Files:** sections, a Bin that keeps deleted notes for a week, drag to reorder, rename in place, and a collapsible strip.
+- **Links between notes:** `[text](note.md)` opens that note; links to notes that do not exist are dimmed.
 - **Two windows:** open a second note next to the first; new files open in the window you last clicked.
 - **Keep your notes:** notes are saved in your browser as you type, and listed under Recent.
 - **Backups:** a copy is taken every 4 minutes if something changed (up to 15, covering the last hour), then one per day for 20 days. Exporting with backups puts them under a `# Backup` heading at the bottom; importing that file restores them.

@@ -3,7 +3,7 @@ A quick tour of what Trail MD renders. Click any line to see its syntax. #sample
 
 ## Text styles
 Plain, **bold**, *italic*, ~~strikethrough~~, ==highlight==, `inline code` and a [link](https://example.com). Bare links work too: https://example.com
-An internal link looks like [[Another note]] or [[Another note|with an alias]]. %%This comment is hidden unless you click it.%%
+A link to another note looks like [Welcome](Welcome.md) and opens that note when clicked. A link to a note that does not exist, like [missing](missing.md), is dimmed. %%This comment is hidden unless you click it.%%
 
 ## Lists
 - Bullet one
