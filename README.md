@@ -12,6 +12,9 @@
 - **Fold and outline:** fold any heading, fold all from the right-click menu, and jump around from the Outline panel in the sidebar.
 - **Files:** sections, a Bin that keeps deleted notes for a week, drag to reorder, rename in place, and a collapsible strip.
 - **Links between notes:** `[text](note.md)` opens that note; links to notes that do not exist are dimmed.
+- **Bin preview:** deleted notes can be previewed read-only until you restore them.
+- **Per-window history:** arrows in each window banner go back and forward through the files you opened there.
+- **Auto links:** typing `name.md` and a space turns it into `[name](name.md)`; Ctrl+Z undoes it.
 - **Two windows:** open a second note next to the first; new files open in the window you last clicked.
 - **Keep your notes:** notes are saved in your browser as you type, and listed under Recent.
 - **Backups:** a copy is taken every 4 minutes if something changed (up to 15, covering the last hour), then one per day for 20 days. Exporting with backups puts them under a `# Backup` heading at the bottom; importing that file restores them.
@@ -37,6 +40,9 @@ Everything stays in your browser (`localStorage`). No analytics, and nothing is 
 
 ## Licence
 [GNU GPL v3.0 or later](LICENSE). Copyright (C) 2026 dvynsh3.
+
+## Install as an app (PWA)
+Trail MD is a progressive web app: it works offline after the first visit and can be installed from Chrome, Edge or on Android (Install in the address bar or menu). On desktop Firefox it still caches itself for offline use, but Firefox cannot install web apps. Installed copies can also be set as the handler for `.md` files. Files: `manifest.webmanifest`, `sw.js` and `icons/`. When you publish a new version, bump `CACHE` in `sw.js` so people get it.
 
 ## Developing
 The CodeMirror 6 bundle (state, view, commands) is built into `index.html`, so the app is one file plus `docx.js` (only needed for Word export). To rebuild it: `npm i @codemirror/state@6.4.1 @codemirror/view@6.26.3 @codemirror/commands@6.5.0 esbuild`, bundle with esbuild as an IIFE that sets `window.CM`, and paste the result into the first script tag.

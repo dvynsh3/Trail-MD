@@ -2,6 +2,9 @@
 ## v0.1.0 (2026-11-29)
 First version: live-preview markdown editor, one or two windows, recent files, toolbar, templates, in-browser backups, export to .md and PDF.
 
+## v0.5.1 (2026-12-04)
+Installable offline app (manifest, service worker, icons). Backups are now per window, bin files can be previewed read-only, back and forward arrows in window banners, typing name.md becomes a link (Ctrl+Z undoes it), logo shown when no window is open, real font names with Calibri added, split buttons highlight as one, right-click menu reordered and padded, Ctrl+/ toggles the shortcuts popup, favicon with a dark outline, hamburger icon fixed, saving is debounced and selection changes no longer rebuild the whole preview.
+
 ## v0.5.0 (2026-12-02)
 Files sidebar with sections, Bin (7 days), drag to reorder, custom sort, resize and collapse strip, rename and context menus; same file in both windows with live mirroring; backups open beside a single window without changing it when another file opens; font picker; split buttons (right-click for options) with shortcuts in hover text; table size grid and column alignment; toggling bold/italic/code; wrap selection by typing a symbol; paste a link over selected text; links to other notes with [text](note.md); wiki links removed; favicon; unified window focus.
 
