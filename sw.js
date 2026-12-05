@@ -1,5 +1,5 @@
 // Trail MD service worker: works offline after the first visit.
-const CACHE = 'trail-md-v0.5.1';
+const CACHE = 'trail-md-v0.5.2';
 const SHELL = ['./', './index.html', './docx.js', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png', './icons/icon-maskable-512.png', './icons/apple-touch-icon.png'];
 
 self.addEventListener('install', e => {

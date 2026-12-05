@@ -2,6 +2,9 @@
 ## v0.1.0 (2026-11-29)
 First version: live-preview markdown editor, one or two windows, recent files, toolbar, templates, in-browser backups, export to .md and PDF.
 
+## v0.5.2 (2026-12-05)
+First launch shows an empty start screen with a larger logo and a new-file link, bin previews are greyed with a trash icon and an icon restore button, red delete items in menus, focused-file outline back, circled numbers in the collapsed sidebar, double-click a dimmed note link to create that note, icon-only Window/Inline toggle, Esc leaves the backups page, the one-file backup view can be downloaded and edited, no more flicker on the redo button when opening search.
+
 ## v0.5.1 (2026-12-04)
 Installable offline app (manifest, service worker, icons). Backups are now per window, bin files can be previewed read-only, back and forward arrows in window banners, typing name.md becomes a link (Ctrl+Z undoes it), logo shown when no window is open, real font names with Calibri added, split buttons highlight as one, right-click menu reordered and padded, Ctrl+/ toggles the shortcuts popup, favicon with a dark outline, hamburger icon fixed, saving is debounced and selection changes no longer rebuild the whole preview.
 
