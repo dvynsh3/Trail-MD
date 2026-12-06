@@ -48,5 +48,5 @@ Trail MD is a progressive web app: it works offline after the first visit and ca
 The CodeMirror 6 bundle (state, view, commands) is built into `index.html`, so the app is one file plus `docx.js` (only needed for Word export). To rebuild it: `npm i @codemirror/state@6.4.1 @codemirror/view@6.26.3 @codemirror/commands@6.5.0 esbuild`, bundle with esbuild as an IIFE that sets `window.CM`, and paste the result into the first script tag.
 
 ## Sample notes
-`samples/` holds the notes that ship with the app (Welcome, an Obsidian syntax test and a feature tour). They are also built into `index.html` and will be removed in the first major version.
+`samples/` holds the two notes that ship with the app (Walkthrough and Sample). They are also built into `index.html` and will be removed in the first major version.
 `docx.js` is the offline build of the docx library used for Word export.
