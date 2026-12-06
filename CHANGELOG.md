@@ -2,6 +2,9 @@
 ## v0.1.0 (2026-11-29)
 First version: live-preview markdown editor, one or two windows, recent files, toolbar, templates, in-browser backups, export to .md and PDF.
 
+## v0.5.3 (2026-12-06)
+Sharper high-resolution logo, circular favicon, only two bundled notes (Walkthrough and Sample, added to the Sample section for existing users), "Remove section" in the section menu, numbered strip buttons back to rounded squares.
+
 ## v0.5.2 (2026-12-05)
 First launch shows an empty start screen with a larger logo and a new-file link, bin previews are greyed with a trash icon and an icon restore button, red delete items in menus, focused-file outline back, circled numbers in the collapsed sidebar, double-click a dimmed note link to create that note, icon-only Window/Inline toggle, Esc leaves the backups page, the one-file backup view can be downloaded and edited, no more flicker on the redo button when opening search.
 
