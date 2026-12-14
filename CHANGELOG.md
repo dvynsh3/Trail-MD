@@ -2,6 +2,9 @@
 ## v0.1.0 (2026-11-29)
 First version: live-preview markdown editor, one or two windows, recent files, toolbar, templates, in-browser backups, export to .md and PDF.
 
+## v0.5.4 (2026-12-07)
+Line numbers sit in the margin and no longer change the text width (smaller digits), checkboxes tick with one click, wrapped list lines align under the text with nesting and solid / hollow / square bullets, scrollbars fade out when idle, scrolling past the last line, Enter in a numbered or lettered list renumbers the rest (and respects the starting number), scroll position is kept per line when windows are rebuilt, bold-italic (***text***) renders, links open in a new tab on click and Ctrl+click edits them.
+
 ## v0.5.3 (2026-12-06)
 Sharper high-resolution logo, circular favicon, only two bundled notes (Walkthrough and Sample, added to the Sample section for existing users), "Remove section" in the section menu, numbered strip buttons back to rounded squares.
 
