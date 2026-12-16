@@ -2,6 +2,9 @@
 ## v0.1.0 (2026-11-29)
 First version: live-preview markdown editor, one or two windows, recent files, toolbar, templates, in-browser backups, export to .md and PDF.
 
+## v0.5.5 (2026-12-15)
+Numbered lists no longer slide off the left edge (hanging indent fixed), list markers and alignment stay in preview on the cursor line (Backspace at the start of the content turns the line into plain text), heading fold arrows only show on hover and hide the line number under them, line numbers use the editor's own gutter again so they line up with every line while the text column stays put, scroll position restore is exact and no longer drifts when windows rebuild, links open on click (new tab or note) and no longer blank the windows, Delete all files moved to the bottom of the section menu.
+
 ## v0.5.4 (2026-12-07)
 Line numbers sit in the margin and no longer change the text width (smaller digits), checkboxes tick with one click, wrapped list lines align under the text with nesting and solid / hollow / square bullets, scrollbars fade out when idle, scrolling past the last line, Enter in a numbered or lettered list renumbers the rest (and respects the starting number), scroll position is kept per line when windows are rebuilt, bold-italic (***text***) renders, links open in a new tab on click and Ctrl+click edits them.
 
