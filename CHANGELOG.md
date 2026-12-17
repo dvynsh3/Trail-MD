@@ -2,6 +2,9 @@
 ## v0.1.0 (2026-11-29)
 First version: live-preview markdown editor, one or two windows, recent files, toolbar, templates, in-browser backups, export to .md and PDF.
 
+## v0.5.6 (2026-12-16)
+Line numbers sit on the baseline of the first row of each line (headings included, wrapped lines use their first row), very long words now start on the first row of a list item and wrap there instead of leaving it blank (list markers float in the left padding).
+
 ## v0.5.5 (2026-12-15)
 Numbered lists no longer slide off the left edge (hanging indent fixed), list markers and alignment stay in preview on the cursor line (Backspace at the start of the content turns the line into plain text), heading fold arrows only show on hover and hide the line number under them, line numbers use the editor's own gutter again so they line up with every line while the text column stays put, scroll position restore is exact and no longer drifts when windows rebuild, links open on click (new tab or note) and no longer blank the windows, Delete all files moved to the bottom of the section menu.
 
